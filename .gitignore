@@ -1,0 +1,24 @@
+﻿__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+.env
+.venv/
+venv/
+*.log
+
+# local IDE/editor files
+.vscode/
+.idea/
+
+# local conda exports or temp files
+*.tmp
+*.bak
+
+# External reference datasets
+data/raw/
+
+# Unrelated research project
+/neuraldecode_007b.py

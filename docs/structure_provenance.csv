@@ -1,0 +1,3 @@
+"Gene","UniProt","StructureID","EvidenceType","Method","ModelVersion","SourceURL","File","RetrievedDate","FileSize","SHA256","Integrity","StructuralQC"
+"PIM2","Q9P1W9","4X7Q","Experimental","X-ray crystallography","Not recorded","https://files.rcsb.org/download/4X7Q.cif","data/raw/structures/PIM2_4X7Q.cif","2026-12-04","745490","2508921472B6CB30A35BDA3F29D75562B24F0C16D623BEA03B6B30B5C785B129","PASS","PENDING"
+"PIM3","Q86V86","AF-Q86V86-F1","Predicted","AlphaFold","6","https://alphafold.ebi.ac.uk/files/AF-Q86V86-F1-model_v6.cif","data/raw/structures/PIM3_AF_Q86V86.cif","2026-12-04","303689","48C9702649F4B77E9F8A2816B03CC38283E609BA03DA26F8B0D257BA1C8E8701","PASS","PENDING"

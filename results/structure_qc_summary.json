@@ -1,0 +1,228 @@
+{
+  "PIM2": {
+    "label": "PIM2",
+    "file": "C:\\Users\\tasni\\PIM-Comparative-Research\\data\\raw\\structures\\PIM2_4X7Q.cif",
+    "model_count": 1,
+    "total_atom_count": 3680,
+    "chains": [
+      {
+        "chain_id": "B",
+        "standard_residue_count": 243,
+        "water_count": 45,
+        "hetero_count": 1,
+        "atom_count": 1946,
+        "min_resseq": 27,
+        "max_resseq": 287,
+        "first_five_residues": [
+          [
+            27,
+            "ALA"
+          ],
+          [
+            28,
+            "PHE"
+          ],
+          [
+            29,
+            "GLU"
+          ],
+          [
+            30,
+            "ALA"
+          ],
+          [
+            31,
+            "GLU"
+          ]
+        ],
+        "last_five_residues": [
+          [
+            283,
+            "ASP"
+          ],
+          [
+            284,
+            "PRO"
+          ],
+          [
+            285,
+            "TRP"
+          ],
+          [
+            286,
+            "MET"
+          ],
+          [
+            287,
+            "GLN"
+          ]
+        ],
+        "hetero_residues": [
+          [
+            "3YR",
+            401,
+            28
+          ]
+        ]
+      },
+      {
+        "chain_id": "A",
+        "standard_residue_count": 217,
+        "water_count": 32,
+        "hetero_count": 2,
+        "atom_count": 1734,
+        "min_resseq": 32,
+        "max_resseq": 287,
+        "first_five_residues": [
+          [
+            32,
+            "TYR"
+          ],
+          [
+            33,
+            "ARG"
+          ],
+          [
+            34,
+            "LEU"
+          ],
+          [
+            35,
+            "GLY"
+          ],
+          [
+            36,
+            "PRO"
+          ]
+        ],
+        "last_five_residues": [
+          [
+            283,
+            "ASP"
+          ],
+          [
+            284,
+            "PRO"
+          ],
+          [
+            285,
+            "TRP"
+          ],
+          [
+            286,
+            "MET"
+          ],
+          [
+            287,
+            "GLN"
+          ]
+        ],
+        "hetero_residues": [
+          [
+            "3YR",
+            401,
+            28
+          ],
+          [
+            "PO4",
+            402,
+            5
+          ]
+        ]
+      }
+    ],
+    "ligands_and_other_hetero": [
+      {
+        "chain": "B",
+        "resname": "3YR",
+        "resseq": 401,
+        "atom_count": 28
+      },
+      {
+        "chain": "A",
+        "resname": "3YR",
+        "resseq": 401,
+        "atom_count": 28
+      },
+      {
+        "chain": "A",
+        "resname": "PO4",
+        "resseq": 402,
+        "atom_count": 5
+      }
+    ]
+  },
+  "PIM3": {
+    "label": "PIM3",
+    "file": "C:\\Users\\tasni\\PIM-Comparative-Research\\data\\raw\\structures\\PIM3_AF_Q86V86.cif",
+    "model_count": 1,
+    "total_atom_count": 2529,
+    "chains": [
+      {
+        "chain_id": "A",
+        "standard_residue_count": 326,
+        "water_count": 0,
+        "hetero_count": 0,
+        "atom_count": 2529,
+        "min_resseq": 1,
+        "max_resseq": 326,
+        "first_five_residues": [
+          [
+            1,
+            "MET"
+          ],
+          [
+            2,
+            "LEU"
+          ],
+          [
+            3,
+            "LEU"
+          ],
+          [
+            4,
+            "SER"
+          ],
+          [
+            5,
+            "LYS"
+          ]
+        ],
+        "last_five_residues": [
+          [
+            322,
+            "SER"
+          ],
+          [
+            323,
+            "SER"
+          ],
+          [
+            324,
+            "GLU"
+          ],
+          [
+            325,
+            "SER"
+          ],
+          [
+            326,
+            "LEU"
+          ]
+        ],
+        "hetero_residues": []
+      }
+    ],
+    "ligands_and_other_hetero": [],
+    "plddt_summary": {
+      "n_residues_with_plddt": 326,
+      "mean": 84.468,
+      "median": 97.19,
+      "min": 25.75,
+      "max": 98.94,
+      "high_confidence_residues_ge_90": 244,
+      "confident_residues_70_to_89_99": 20,
+      "low_confidence_residues_lt_70": 62
+    }
+  }
+}

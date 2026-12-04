@@ -1,0 +1,6 @@
+﻿* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.fasta -text
+*.cif -text
+data/raw/** -text

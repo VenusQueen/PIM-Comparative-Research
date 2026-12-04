@@ -1,0 +1,3 @@
+"Gene","UniProt","Organism","TaxonomyID","SequenceLength","SequenceVersion","Source","File","RetrievedDate","SHA256","Validation"
+"PIM2","Q9P1W9","Homo sapiens","9606","311","1","https://rest.uniprot.org/uniprotkb/Q9P1W9.fasta","data/raw/sequences/PIM2_Q9P1W9.fasta","2026-12-04","874B1639297FE946A5C85615E2D6C67D3FA62A84188C725BD04140D0239F174E","PASS"
+"PIM3","Q86V86","Homo sapiens","9606","326","3","https://rest.uniprot.org/uniprotkb/Q86V86.fasta","data/raw/sequences/PIM3_Q86V86.fasta","2026-12-04","910D962161BE53B0300EF102C19C973310B919CC1DDEC278CC30A2C83D6D1EFB","PASS"

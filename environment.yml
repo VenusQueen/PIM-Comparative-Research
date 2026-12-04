@@ -1,0 +1,12 @@
+﻿name: pim-research
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - biopython
+  - scipy
+  - matplotlib
