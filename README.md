@@ -1,4 +1,4 @@
-﻿# Comparative Structural Pharmacology of Human PIM2 and PIM3
+# Comparative Structural Pharmacology of Human PIM2 and PIM3
 
 ## Research overview
 
@@ -82,3 +82,84 @@ structural pharmacology and drug discovery.
 
 - [Reproducibility instructions](docs/REPRODUCIBILITY.md)
 - [Data licensing and attribution](docs/DATA_LICENSING.md)
+
+## Comparative structural analysis (v0.2.0)
+
+### Key findings
+
+- Overall paired sequence identity: 59.871%.
+- Stable residue correspondences: 307.
+- PIM2 Chain A vs PIM3 CA RMSD: 0.8374 A.
+- PIM2 Chain B vs PIM3 CA RMSD: 0.8210 A.
+- All 20 observed first-shell ligand-contact residues are conserved.
+- Ten nonconserved outer-shell residue pairs were identified.
+- 107 exploratory residue-level geometry comparisons completed.
+
+### Structural superposition
+
+![Kinase structural comparison](results/molecular_figures/PIM2_PIM3_kinase_core.png)
+
+Experimental PIM2 and aligned predicted PIM3 structures.
+Low-confidence PIM3 terminal regions are hidden for display.
+
+### Binding-pocket characterization
+
+![Binding pocket](results/molecular_figures/PIM2_extended_pocket_clean.png)
+
+Green: conserved contact residues.
+Gold: nonconserved outer-shell residues.
+Orange: experimentally resolved PIM2-bound 3YR inhibitor.
+
+### Quantitative comparison
+
+![Pocket comparison](results/figures/PIM2_PIM3_pocket_comparison.png)
+
+![Side-chain geometry](results/figures/PIM2_PIM3_sidechain_geometry.png)
+
+### Research report
+
+[Comparative structural analysis](docs/COMPARATIVE_STRUCTURAL_REPORT.md)
+
+### Current interpretation
+
+The observed immediate inhibitor-contact region is highly
+conserved. Differences in the surrounding chemical
+environment motivate further pharmacological investigation.
+
+These findings are exploratory. No docking, binding-affinity
+prediction or experimentally validated selectivity mechanism
+has been established.
+
+
+### Additional structural evidence
+
+#### PIM3 structural confidence
+
+![Structural confidence](results/figures/PIM3_confidence_profile.png)
+
+Residue-level AlphaFold confidence used to assess
+structural reliability.
+
+#### Residue-level structural deviations
+
+![Structural deviations](results/figures/PIM2_PIM3_structural_deviations.png)
+
+Comparative alpha-carbon deviations following
+rigid-body structural superposition.
+
+#### Conserved inhibitor-contact residues
+
+![Conserved contacts](results/molecular_figures/PIM2_conserved_contact_shell.png)
+
+The 20 observed first-shell PIM2 ligand-contact
+residues are conserved at corresponding PIM3 positions.
+
+#### Candidate residue visualization
+
+![Candidate residues](results/molecular_figures/PIM2_priority_candidates.png)
+
+Selected nonconserved residues for exploratory
+structural and pharmacological investigation.
+
+These candidates do not represent experimentally
+validated determinants of inhibitor selectivity.

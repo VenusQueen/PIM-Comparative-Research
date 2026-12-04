@@ -1,0 +1,21 @@
+PIM2_chain,PIM2_position,PIM2_aa,distance_A,shell,missing_atom_records,missing_atom_names,PIM3_position,PIM3_aa,identical,PIM3_pLDDT,CA_distance_A,low_confidence_flag,missing_atom_flag,large_CA_deviation_flag
+A,40,K,5.84221887588501,Outer shell,4,CD;CE;CG;NZ,48,S,False,82.06,0.4859139202805196,True,True,False
+A,120,L,6.063599109649658,Outer shell,0,,127,E,False,94.38,0.6059238482098975,False,False,False
+A,169,I,6.210028648376465,Outer shell,0,,176,L,False,98.38,0.8195898207144955,False,False,False
+A,171,I,6.44279670715332,Outer shell,0,,178,V,False,98.06,0.8419051254716149,False,False,False
+A,60,I,6.666438579559326,Outer shell,0,,68,V,False,98.0,0.8298748532640149,False,False,False
+A,47,F,6.855889320373535,Outer shell,0,,55,Y,False,97.69,0.994360882044552,False,False,False
+A,37,L,7.208435535430908,Outer shell,0,,45,V,False,96.38,1.1368623077406461,False,False,False
+A,63,I,7.593337535858154,Outer shell,0,,71,V,False,94.06,0.908809607581944,False,False,False
+A,57,Q,7.700645923614502,Outer shell,0,,65,P,False,98.31,0.6194539223965875,False,False,False
+A,62,V,7.92181921005249,Outer shell,0,,70,H,False,96.44,0.7642346006068532,False,False,False
+B,120,L,6.128342151641846,Outer shell,0,,127,E,False,94.38,0.9480483364637685,False,False,False
+B,40,K,6.140989303588867,Outer shell,4,CD;CE;CG;NZ,48,S,False,82.06,0.7941691071859605,True,True,False
+B,169,I,6.30502986907959,Outer shell,0,,176,L,False,98.38,0.5864382241197317,False,False,False
+B,47,F,6.496499538421631,Outer shell,0,,55,Y,False,97.69,1.0491866766836453,False,False,False
+B,60,I,6.555659770965576,Outer shell,0,,68,V,False,98.0,0.5420437720621007,False,False,False
+B,171,I,6.885926723480225,Outer shell,0,,178,V,False,98.06,0.5587517665975322,False,False,False
+B,57,Q,7.709160804748535,Outer shell,0,,65,P,False,98.31,0.5507969659024645,False,False,False
+B,63,I,7.725686550140381,Outer shell,0,,71,V,False,94.06,0.18375230916535584,False,False,False
+B,62,V,7.831620216369629,Outer shell,0,,70,H,False,96.44,0.4967867350311891,False,False,False
+B,37,L,7.944433689117432,Outer shell,0,,45,V,False,96.38,0.9841105825749028,False,False,False

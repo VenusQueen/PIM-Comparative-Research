@@ -1,4 +1,4 @@
-﻿__pycache__/
+__pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
@@ -22,3 +22,7 @@ data/raw/
 
 # Unrelated research project
 /neuraldecode_007b.py
+
+# Molecular coordinate exports and local PyMOL sessions
+*.pse
+results/structural_superposition/*.cif

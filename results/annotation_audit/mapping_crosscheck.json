@@ -1,0 +1,30 @@
+[
+  {
+    "chain": "A",
+    "computed_missing": 94,
+    "deposited_missing": 94,
+    "shared_positions": 92,
+    "only_computed": [
+      51,
+      91
+    ],
+    "only_deposited": [
+      55,
+      95
+    ],
+    "expression_tag_records": 1,
+    "missing_atom_records": 51,
+    "exact_agreement": false
+  },
+  {
+    "chain": "B",
+    "computed_missing": 68,
+    "deposited_missing": 68,
+    "shared_positions": 68,
+    "only_computed": [],
+    "only_deposited": [],
+    "expression_tag_records": 1,
+    "missing_atom_records": 50,
+    "exact_agreement": true
+  }
+]

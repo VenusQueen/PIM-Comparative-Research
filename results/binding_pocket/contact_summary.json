@@ -1,0 +1,22 @@
+[
+  {
+    "chain": "A",
+    "ligand": "3YR",
+    "ligand_heavy_atoms": 28,
+    "contact_residues_4A": 16,
+    "contact_residues_5A": 20,
+    "stable_PIM3_correspondences": 20,
+    "identical_pairs_5A": 20,
+    "nonidentical_pairs_5A": 0
+  },
+  {
+    "chain": "B",
+    "ligand": "3YR",
+    "ligand_heavy_atoms": 28,
+    "contact_residues_4A": 15,
+    "contact_residues_5A": 20,
+    "stable_PIM3_correspondences": 20,
+    "identical_pairs_5A": 20,
+    "nonidentical_pairs_5A": 0
+  }
+]

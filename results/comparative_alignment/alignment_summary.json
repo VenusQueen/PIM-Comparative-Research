@@ -1,0 +1,19 @@
+{
+  "PIM2_length": 311,
+  "PIM3_length": 326,
+  "alignment_method": "Global pairwise BLOSUM62",
+  "gap_open_score": -10,
+  "gap_extend_score": -0.5,
+  "alignment_score": 887.0,
+  "paired_residues": 309,
+  "identical_residues": 185,
+  "nonidentical_paired_residues": 124,
+  "positive_scoring_pairs": 216,
+  "gap_columns": 19,
+  "alignment_columns": 328,
+  "identity_percent_paired": 59.871,
+  "identity_percent_all_columns": 56.402,
+  "positive_score_percent_paired": 69.903,
+  "multiple_optimal_alignments": true,
+  "optimal_alignment_count": 2
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "gene": "PIM2",
+    "chain": "A",
+    "structure_position": 51,
+    "amino_acid": "R",
+    "original_position": 55,
+    "corrected_position": 51
+  },
+  {
+    "gene": "PIM2",
+    "chain": "A",
+    "structure_position": 91,
+    "amino_acid": "G",
+    "original_position": 95,
+    "corrected_position": 91
+  }
+]

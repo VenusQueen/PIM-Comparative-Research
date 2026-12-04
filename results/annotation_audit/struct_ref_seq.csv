@@ -1,0 +1,3 @@
+align_id,ref_id,pdbx_PDB_id_code,pdbx_strand_id,seq_align_beg,pdbx_seq_align_beg_ins_code,seq_align_end,pdbx_seq_align_end_ins_code,pdbx_db_accession,db_align_beg,pdbx_db_align_beg_ins_code,db_align_end,pdbx_db_align_end_ins_code,pdbx_auth_seq_align_beg,pdbx_auth_seq_align_end
+1,1,4X7Q,B,2,?,312,?,Q9P1W9,1,?,311,?,1,311
+2,1,4X7Q,A,2,?,312,?,Q9P1W9,1,?,311,?,1,311
