@@ -1,0 +1,40 @@
+{
+  "experiment": "PIM_QSAR_001",
+  "assay_group": "AP001",
+  "sample_size": 192,
+  "feature_count": 2064,
+  "fingerprint_bits": 2048,
+  "descriptor_names": [
+    "MolWt",
+    "ExactMolWt",
+    "MolLogP",
+    "TPSA",
+    "HBD",
+    "HBA",
+    "RotatableBonds",
+    "HeavyAtomCount",
+    "RingCount",
+    "AromaticRings",
+    "AliphaticRings",
+    "FractionCSP3",
+    "FormalCharge",
+    "MolMR",
+    "BertzCT",
+    "LabuteASA"
+  ],
+  "seed": 42,
+  "sklearn_version": "1.9.1",
+  "ridge_alpha": 10.0,
+  "random_forest_trees": 300,
+  "random_forest_min_samples_leaf": 2,
+  "random_forest_max_features": 0.5,
+  "model_fits": 90,
+  "hyperparameter_tuning": false,
+  "validation": [
+    "random_5fold",
+    "audited_scaffold_5fold"
+  ],
+  "evidence_status": "exploratory_assay_specific",
+  "intrinsic_selectivity_validated": false,
+  "strict_benchmark_eligible": false
+}

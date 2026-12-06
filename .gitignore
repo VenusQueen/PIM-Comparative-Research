@@ -26,3 +26,5 @@ data/raw/
 # Molecular coordinate exports and local PyMOL sessions
 *.pse
 results/structural_superposition/*.cif
+/environment-before-ml.yml
+/environment-before-rdkit.yml

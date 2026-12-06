@@ -163,3 +163,76 @@ structural and pharmacological investigation.
 
 These candidates do not represent experimentally
 validated determinants of inhibitor selectivity.
+
+## v0.3.0: Pharmacology, Cheminformatics and QSAR
+
+The comparative PIM2/PIM3 research workflow now extends
+structural bioinformatics into experimental pharmacology,
+molecular feature engineering and exploratory machine learning.
+
+### Research highlights
+
+- 3,977 ChEMBL activity records acquired.
+- 881 paired pharmacological comparisons reconciled.
+- 870 unique feature-ready molecular structures.
+- 2,048-bit Morgan fingerprints and 16 molecular descriptors.
+- 180 exploratory QSAR model fits.
+- 6,912 out-of-fold prediction records.
+- Connectivity-aware scaffold validation.
+
+### Experimental ATP sensitivity
+
+Under a hypothetical competitive-inhibition model,
+105 of 192 AP001 comparisons reversed apparent kinase
+preference following ATP normalization.
+
+These estimates are not experimentally measured Ki values.
+
+### Exploratory machine-learning performance
+
+| Target | Model | Scaffold MAE | Scaffold R-squared |
+|---|---|---:|---:|
+| PIM2 pIC50 | Ridge | 0.5043 | 0.3873 |
+| PIM3 pIC50 | Ridge | 0.4571 | 0.4293 |
+| Comparative delta pIC50 | Random forest | 0.1892 | 0.0991 |
+
+These models predict assay-specific reported activities.
+Intrinsic kinase selectivity and independent external
+generalization have not been established.
+
+### Research figures
+
+![Scaffold validation](results/figures/machine_learning/01_corrected_scaffold_performance.png)
+
+![Validation sensitivity](results/figures/machine_learning/03_random_vs_scaffold_validation.png)
+
+### Documentation
+
+- [Release v0.3.0](docs/RELEASE_v0.3.0.md)
+- [Pharmacology data attribution](docs/PHARMACOLOGY_DATA_ATTRIBUTION.md)
+- [Environment specification](environment-v0.3.0.yml)
+
+### Distribution scope
+
+This release contains research software, documentation,
+selected aggregate metrics and scientific figures.
+
+Compound-level derived datasets, full source metadata,
+molecular feature matrices and individual predictions
+are retained locally pending redistribution review.
+
+The published repository is therefore not a complete
+standalone reproduction bundle.
+
+
+## Primary-source verification status
+
+AP001 ATP normalization is an exploratory sensitivity
+analysis conditional on the assumed assay parameters
+and a competitive-inhibition model.
+
+Independent verification of the original patent protocol
+and compound-level activity transcription remains pending.
+
+These results must not be interpreted as validated
+intrinsic kinase selectivity or experimentally measured Ki.
