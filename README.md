@@ -6,11 +6,9 @@ An independent computational research project investigating
 structural differences between human PIM2 and PIM3 kinases
 and their potential relationship to inhibitor activity.
 
-## Updated research question (December 8, 2026)
+## Research direction (December 8, 2026)
 
-**How much apparent PIM kinase isoform selectivity reflects intrinsic molecular interactions rather than biochemical assay conditions, structural representations and chemical-data coverage?**
-
-The planned investigation will prioritize comparable experimental measurements, assay-aware controls and scaffold- and source-held-out validation. Molecular, structural and assay-informed models will be compared with appropriate baselines. Existing exploratory structural and QSAR analyses are retained as foundations, not proof of intrinsic selectivity. Feasibility depends on sufficiently comparable primary-source measurements. Novelty and external validity remain to be established.
+This independent research investigates comparative kinase pharmacology and the relationship between molecular structure and inhibitor activity. Preliminary structural screening has been completed for 111 compounds. This screening is exploratory and does not establish validated selectivity labels or confirmed drug candidates. Further experimental-data verification and independent evaluation are in progress. Detailed unpublished hypotheses and experimental plans are not disclosed here.
 
 ## Current findings
 
