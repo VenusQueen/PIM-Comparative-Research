@@ -6,9 +6,9 @@ An independent computational research project investigating
 structural differences between human PIM2 and PIM3 kinases
 and their potential relationship to inhibitor activity.
 
-## Research direction (December 8, 2026)
+## Research direction (December 15, 2026)
 
-This independent research investigates comparative kinase pharmacology and the relationship between molecular structure and inhibitor activity. Preliminary structural screening has been completed for 111 compounds. This screening is exploratory and does not establish validated selectivity labels or confirmed drug candidates. Further experimental-data verification and independent evaluation are in progress. Detailed unpublished hypotheses and experimental plans are not disclosed here.
+This independent research investigates comparative kinase pharmacology and the relationship between molecular structure and inhibitor activity. Preliminary structural screening has been completed for 111 compounds. This screening is exploratory and does not establish validated selectivity labels or confirmed drug candidates. Further experimental-data verification and independent evaluation are in progress. A research manuscript draft is in internal review. It has not been submitted, accepted or peer reviewed. The public repository remains a record of earlier released computational work; newer analyses, unpublished figures, hypotheses and the manuscript itself are not disclosed here.
 
 ## Current findings
 
@@ -42,7 +42,7 @@ terminal regions 1-32 and 297-326.
 - [Sequence provenance](docs/sequence_provenance.csv)
 - [Structure provenance](docs/structure_provenance.csv)
 
-## Research milestones
+## Initial structural-QC release milestones (historical)
 
 - [x] Reference sequence acquisition
 - [x] Reference structure acquisition
@@ -66,8 +66,7 @@ confirmation against deposited structural annotations.
 
 Binding-pocket suitability remains unvalidated.
 
-No docking, inhibitor ranking, selectivity predictions or
-experimental activity measurements have been generated.
+The initial structural-QC release did not include docking, inhibitor ranking, selectivity predictions or experimental activity measurements. Later exploratory computational work is distinct from this historical release and does not establish experimentally validated selectivity.
 
 ## Data availability
 
@@ -130,9 +129,7 @@ The observed immediate inhibitor-contact region is highly
 conserved. Differences in the surrounding chemical
 environment motivate further pharmacological investigation.
 
-These findings are exploratory. No docking, binding-affinity
-prediction or experimentally validated selectivity mechanism
-has been established.
+These findings are exploratory. This structural-analysis release does not establish a validated docking or binding-affinity prediction workflow or an experimentally validated selectivity mechanism.
 
 
 ### Additional structural evidence
