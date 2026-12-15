@@ -10,9 +10,9 @@ Mapped 307 stable residue correspondences, analyzed 2,856 docked poses and indep
 
 Completed an integrated research manuscript, seven scientific figures, eight supplementary sections and a checksum-verified private evidence archive containing 110 unique files. Selected earlier figures, methods and aggregate results are available in this repository.
 
-**Current status:** Manuscript in internal scientific review and preparation for journal submission. Not yet submitted or peer reviewed.
+**Research status:** Computational investigation, structural validation, statistical modeling and reproducibility documentation completed. The integrated manuscript is undergoing internal scientific review in preparation for journal submission. Not yet submitted or peer reviewed.
 
-**Next validation:** External chemical generalization, matched biochemical measurements and experimental confirmation of intrinsic kinase selectivity. No experimentally validated drug candidates or therapeutic efficacy are claimed.
+**Scientific scope:** This computational study evaluates modeling reliability and assay-dependent pharmacological interpretation. It does not claim experimentally confirmed intrinsic kinase selectivity, validated drug candidates or therapeutic efficacy. External chemical generalization and matched biochemical experiments are potential extensions beyond the completed study.
 
 [Research portfolio](https://venusqueen.github.io/research.html#research-progress)
 
