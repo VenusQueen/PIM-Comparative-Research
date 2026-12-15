@@ -1,14 +1,24 @@
-# Comparative Structural Pharmacology of Human PIM2 and PIM3
+# PIM Kinase Comparative Modeling | PIM1 / PIM2 / PIM3
 
-## Research overview
+## Current manuscript status (December 15, 2026)
 
-An independent computational research project investigating
-structural differences between human PIM2 and PIM3 kinases
-and their potential relationship to inhibitor activity.
+**3,977 ChEMBL activity records · 881 paired activity comparisons · 870 descriptor-ready compounds · 144 docking runs · 180 model fits**
 
-## Research direction (December 15, 2026)
+Developed an integrated computational framework investigating molecular docking reliability, structural uncertainty, chemical generalization and assay-dependent pharmacological interpretation across human PIM kinases. The expanded PIM1 crystallographic benchmark complements the earlier PIM2/PIM3 work.
 
-This independent research investigates comparative kinase pharmacology and the relationship between molecular structure and inhibitor activity. Preliminary structural screening has been completed for 111 compounds. This screening is exploratory and does not establish validated selectivity labels or confirmed drug candidates. Further experimental-data verification and independent evaluation are in progress. A research manuscript draft is in internal review. It has not been submitted, accepted or peer reviewed. The public repository remains a record of earlier released computational work; newer analyses, unpublished figures, hypotheses and the manuscript itself are not disclosed here.
+Mapped 307 stable residue correspondences, analyzed 2,856 docked poses and independently verified 2,496 experimental-reference pose classifications. Evaluated representation-aware QSAR models, generating 6,912 out-of-fold predictions, and reconciled primary patent assay conditions to investigate ATP-dependent changes in apparent kinase preference.
+
+Completed an integrated research manuscript, seven scientific figures, eight supplementary sections and a checksum-verified private evidence archive containing 110 unique files. Selected earlier figures, methods and aggregate results are available in this repository.
+
+**Current status:** Manuscript in internal scientific review and preparation for journal submission. Not yet submitted or peer reviewed.
+
+**Next validation:** External chemical generalization, matched biochemical measurements and experimental confirmation of intrinsic kinase selectivity. No experimentally validated drug candidates or therapeutic efficacy are claimed.
+
+[Research portfolio](https://venusqueen.github.io/research.html#research-progress)
+
+## Historical public releases: PIM2/PIM3
+
+The following sections document earlier public releases and their original scope. Historical limitations are retained for reproducibility; the updated manuscript status above supersedes earlier project-status statements. Newer unpublished results, figures, protocols and evidence files remain private.
 
 ## Current findings
 
@@ -226,14 +236,13 @@ The published repository is therefore not a complete
 standalone reproduction bundle.
 
 
-## Primary-source verification status
+## Primary-source verification status (historical release)
 
 AP001 ATP normalization is an exploratory sensitivity
 analysis conditional on the assumed assay parameters
 and a competitive-inhibition model.
 
-Independent verification of the original patent protocol
-and compound-level activity transcription remains pending.
+At the time of this public release, independent verification of the original patent protocol and compound-level activity transcription was pending. Primary patent assay conditions have since been reconciled for the manuscript; this historical section describes the earlier release and does not establish experimental confirmation of intrinsic selectivity.
 
 These results must not be interpreted as validated
 intrinsic kinase selectivity or experimentally measured Ki.
